@@ -1,0 +1,587 @@
+[
+  {
+    "lecture": 1,
+    "slide": 73,
+    "folder": "Lecture01/Lab01_Environment"
+  },
+  {
+    "lecture": 1,
+    "slide": 74,
+    "folder": "Lecture01/Lab02_StudentProfile"
+  },
+  {
+    "lecture": 1,
+    "slide": 75,
+    "folder": "Lecture01/Lab03_Arithmetic"
+  },
+  {
+    "lecture": 1,
+    "slide": 76,
+    "folder": "Lecture01/Lab04_GradeChecker"
+  },
+  {
+    "lecture": 1,
+    "slide": 77,
+    "folder": "Lecture01/Lab05_RoleChecker"
+  },
+  {
+    "lecture": 1,
+    "slide": 78,
+    "folder": "Lecture01/Lab06_SalaryDecision"
+  },
+  {
+    "lecture": 1,
+    "slide": 79,
+    "folder": "Lecture01/MiniProject_ResultCard"
+  },
+  {
+    "lecture": 1,
+    "slide": 84,
+    "folder": "Lecture01/Assignment"
+  },
+  {
+    "lecture": 2,
+    "slide": 76,
+    "folder": "Lecture02/Lab01_Loops"
+  },
+  {
+    "lecture": 2,
+    "slide": 77,
+    "folder": "Lecture02/Lab02_Multiplication"
+  },
+  {
+    "lecture": 2,
+    "slide": 78,
+    "folder": "Lecture02/Lab03_StudentList"
+  },
+  {
+    "lecture": 2,
+    "slide": 79,
+    "folder": "Lecture02/Lab04_Functions"
+  },
+  {
+    "lecture": 2,
+    "slide": 80,
+    "folder": "Lecture02/Lab05_GradeFunction"
+  },
+  {
+    "lecture": 2,
+    "slide": 81,
+    "folder": "Lecture02/Lab06_Scope"
+  },
+  {
+    "lecture": 2,
+    "slide": 82,
+    "folder": "Lecture02/Lab07_StaticCounter"
+  },
+  {
+    "lecture": 2,
+    "slide": 83,
+    "folder": "Lecture02/MiniProject_Invoice"
+  },
+  {
+    "lecture": 2,
+    "slide": 88,
+    "folder": "Lecture02/Assignment"
+  },
+  {
+    "lecture": 3,
+    "slide": 84,
+    "folder": "Lecture03/Lab01_Registration"
+  },
+  {
+    "lecture": 3,
+    "slide": 85,
+    "folder": "Lecture03/Lab02_GetSearch"
+  },
+  {
+    "lecture": 3,
+    "slide": 86,
+    "folder": "Lecture03/Lab03_GetFilters"
+  },
+  {
+    "lecture": 3,
+    "slide": 87,
+    "folder": "Lecture03/Lab04_Validation"
+  },
+  {
+    "lecture": 3,
+    "slide": 88,
+    "folder": "Lecture03/Lab05_StickyForm"
+  },
+  {
+    "lecture": 3,
+    "slide": 89,
+    "folder": "Lecture03/Lab06_SamePage"
+  },
+  {
+    "lecture": 3,
+    "slide": 90,
+    "folder": "Lecture03/Lab07_Redirect"
+  },
+  {
+    "lecture": 3,
+    "slide": 91,
+    "folder": "Lecture03/Lab08_Checkboxes"
+  },
+  {
+    "lecture": 3,
+    "slide": 92,
+    "folder": "Lecture03/MiniProject_Admission"
+  },
+  {
+    "lecture": 3,
+    "slide": 99,
+    "folder": "Lecture03/Assignment"
+  },
+  {
+    "lecture": 4,
+    "slide": 87,
+    "folder": "Lecture04/Lab01_ReadWrite"
+  },
+  {
+    "lecture": 4,
+    "slide": 88,
+    "folder": "Lecture04/Lab02_StudentLog"
+  },
+  {
+    "lecture": 4,
+    "slide": 89,
+    "folder": "Lecture04/Lab03_FileCRUD"
+  },
+  {
+    "lecture": 4,
+    "slide": 90,
+    "folder": "Lecture04/Lab04_DirectoryBrowser"
+  },
+  {
+    "lecture": 4,
+    "slide": 91,
+    "folder": "Lecture04/Lab05_BasicUpload"
+  },
+  {
+    "lecture": 4,
+    "slide": 92,
+    "folder": "Lecture04/Lab06_ImageUpload"
+  },
+  {
+    "lecture": 4,
+    "slide": 93,
+    "folder": "Lecture04/Lab07_PdfUpload"
+  },
+  {
+    "lecture": 4,
+    "slide": 94,
+    "folder": "Lecture04/Lab08_FileManager"
+  },
+  {
+    "lecture": 4,
+    "slide": 95,
+    "folder": "Lecture04/MiniProject_Submissions"
+  },
+  {
+    "lecture": 4,
+    "slide": 102,
+    "folder": "Lecture04/Assignment"
+  },
+  {
+    "lecture": 5,
+    "slide": 78,
+    "folder": "Lecture05/Lab01_DateFormatter"
+  },
+  {
+    "lecture": 5,
+    "slide": 79,
+    "folder": "Lecture05/Lab02_Countdown"
+  },
+  {
+    "lecture": 5,
+    "slide": 80,
+    "folder": "Lecture05/Lab03_Appointment"
+  },
+  {
+    "lecture": 5,
+    "slide": 81,
+    "folder": "Lecture05/Lab04_AgeCalculator"
+  },
+  {
+    "lecture": 5,
+    "slide": 82,
+    "folder": "Lecture05/Lab05_Deadline"
+  },
+  {
+    "lecture": 5,
+    "slide": 83,
+    "folder": "Lecture05/Lab06_TimeZones"
+  },
+  {
+    "lecture": 5,
+    "slide": 84,
+    "folder": "Lecture05/Lab07_DateRange"
+  },
+  {
+    "lecture": 5,
+    "slide": 85,
+    "folder": "Lecture05/Lab08_ActivityLog"
+  },
+  {
+    "lecture": 5,
+    "slide": 86,
+    "folder": "Lecture05/MiniProject_Booking"
+  },
+  {
+    "lecture": 5,
+    "slide": 93,
+    "folder": "Lecture05/Assignment"
+  },
+  {
+    "lecture": 6,
+    "slide": 78,
+    "folder": "Lecture06/Lab01_StudentClass"
+  },
+  {
+    "lecture": 6,
+    "slide": 79,
+    "folder": "Lecture06/Lab02_BankAccount"
+  },
+  {
+    "lecture": 6,
+    "slide": 80,
+    "folder": "Lecture06/Lab03_Inheritance"
+  },
+  {
+    "lecture": 6,
+    "slide": 81,
+    "folder": "Lecture06/Lab04_AbstractPayment"
+  },
+  {
+    "lecture": 6,
+    "slide": 82,
+    "folder": "Lecture06/Lab05_Polymorphism"
+  },
+  {
+    "lecture": 6,
+    "slide": 83,
+    "folder": "Lecture06/Lab06_Inventory"
+  },
+  {
+    "lecture": 6,
+    "slide": 84,
+    "folder": "Lecture06/Lab07_TraitNamespace"
+  },
+  {
+    "lecture": 6,
+    "slide": 85,
+    "folder": "Lecture06/Lab08_OopForm"
+  },
+  {
+    "lecture": 6,
+    "slide": 86,
+    "folder": "Lecture06/MiniProject_StudentManagement"
+  },
+  {
+    "lecture": 6,
+    "slide": 93,
+    "folder": "Lecture06/Assignment"
+  },
+  {
+    "lecture": 7,
+    "slide": 71,
+    "folder": "Lecture07/Lab01_CreateDatabase"
+  },
+  {
+    "lecture": 7,
+    "slide": 72,
+    "folder": "Lecture07/Lab02_SqlInsert"
+  },
+  {
+    "lecture": 7,
+    "slide": 73,
+    "folder": "Lecture07/Lab03_PdoConnection"
+  },
+  {
+    "lecture": 7,
+    "slide": 74,
+    "folder": "Lecture07/Lab04_RegistrationForm"
+  },
+  {
+    "lecture": 7,
+    "slide": 75,
+    "folder": "Lecture07/Lab05_PreparedInsert"
+  },
+  {
+    "lecture": 7,
+    "slide": 76,
+    "folder": "Lecture07/Lab06_LastInsertId"
+  },
+  {
+    "lecture": 7,
+    "slide": 77,
+    "folder": "Lecture07/Lab07_OopDatabase"
+  },
+  {
+    "lecture": 7,
+    "slide": 78,
+    "folder": "Lecture07/Lab08_SecurityReview"
+  },
+  {
+    "lecture": 7,
+    "slide": 79,
+    "folder": "Lecture07/MiniProject_StudentRegistration"
+  },
+  {
+    "lecture": 7,
+    "slide": 85,
+    "folder": "Lecture07/Assignment"
+  },
+  {
+    "lecture": 8,
+    "slide": 67,
+    "folder": "Lecture08/Lab01_DatabasePreparation"
+  },
+  {
+    "lecture": 8,
+    "slide": 68,
+    "folder": "Lecture08/Lab02_Create"
+  },
+  {
+    "lecture": 8,
+    "slide": 69,
+    "folder": "Lecture08/Lab03_Read"
+  },
+  {
+    "lecture": 8,
+    "slide": 70,
+    "folder": "Lecture08/Lab04_ReadOne"
+  },
+  {
+    "lecture": 8,
+    "slide": 71,
+    "folder": "Lecture08/Lab05_Update"
+  },
+  {
+    "lecture": 8,
+    "slide": 72,
+    "folder": "Lecture08/Lab06_Delete"
+  },
+  {
+    "lecture": 8,
+    "slide": 73,
+    "folder": "Lecture08/Lab07_Search"
+  },
+  {
+    "lecture": 8,
+    "slide": 74,
+    "folder": "Lecture08/Lab08_OopRepository"
+  },
+  {
+    "lecture": 8,
+    "slide": 75,
+    "folder": "Lecture08/MiniProject_StudentCRUD"
+  },
+  {
+    "lecture": 8,
+    "slide": 82,
+    "folder": "Lecture08/Assignment"
+  },
+  {
+    "lecture": 9,
+    "slide": 72,
+    "folder": "Lecture09/Lab01_ErrorTypes"
+  },
+  {
+    "lecture": 9,
+    "slide": 73,
+    "folder": "Lecture09/Lab02_ErrorReporting"
+  },
+  {
+    "lecture": 9,
+    "slide": 74,
+    "folder": "Lecture09/Lab03_Exceptions"
+  },
+  {
+    "lecture": 9,
+    "slide": 75,
+    "folder": "Lecture09/Lab04_CustomException"
+  },
+  {
+    "lecture": 9,
+    "slide": 76,
+    "folder": "Lecture09/Lab05_PdoException"
+  },
+  {
+    "lecture": 9,
+    "slide": 77,
+    "folder": "Lecture09/Lab06_GlobalHandler"
+  },
+  {
+    "lecture": 9,
+    "slide": 78,
+    "folder": "Lecture09/Lab07_ContactForm"
+  },
+  {
+    "lecture": 9,
+    "slide": 79,
+    "folder": "Lecture09/Lab08_CrudHardening"
+  },
+  {
+    "lecture": 9,
+    "slide": 80,
+    "folder": "Lecture09/MiniProject_RobustStudentCRUD"
+  },
+  {
+    "lecture": 9,
+    "slide": 86,
+    "folder": "Lecture09/Assignment"
+  },
+  {
+    "lecture": 10,
+    "slide": 76,
+    "folder": "Lecture10/Lab01_Sessions"
+  },
+  {
+    "lecture": 10,
+    "slide": 77,
+    "folder": "Lecture10/Lab02_Cookies"
+  },
+  {
+    "lecture": 10,
+    "slide": 78,
+    "folder": "Lecture10/Lab03_UsersTable"
+  },
+  {
+    "lecture": 10,
+    "slide": 79,
+    "folder": "Lecture10/Lab04_Registration"
+  },
+  {
+    "lecture": 10,
+    "slide": 80,
+    "folder": "Lecture10/Lab05_Login"
+  },
+  {
+    "lecture": 10,
+    "slide": 81,
+    "folder": "Lecture10/Lab06_ProtectedDashboard"
+  },
+  {
+    "lecture": 10,
+    "slide": 82,
+    "folder": "Lecture10/Lab07_LogoutTimeout"
+  },
+  {
+    "lecture": 10,
+    "slide": 83,
+    "folder": "Lecture10/Lab08_AuthorizationCsrf"
+  },
+  {
+    "lecture": 10,
+    "slide": 84,
+    "folder": "Lecture10/MiniProject_StudentPortal"
+  },
+  {
+    "lecture": 10,
+    "slide": 90,
+    "folder": "Lecture10/Assignment"
+  },
+  {
+    "lecture": 11,
+    "slide": 72,
+    "folder": "Lecture11/Lab01_PaginationMath"
+  },
+  {
+    "lecture": 11,
+    "slide": 73,
+    "folder": "Lecture11/Lab02_LimitOffset"
+  },
+  {
+    "lecture": 11,
+    "slide": 74,
+    "folder": "Lecture11/Lab03_PhpPagination"
+  },
+  {
+    "lecture": 11,
+    "slide": 75,
+    "folder": "Lecture11/Lab04_PreviousNext"
+  },
+  {
+    "lecture": 11,
+    "slide": 76,
+    "folder": "Lecture11/Lab05_NumberedPages"
+  },
+  {
+    "lecture": 11,
+    "slide": 77,
+    "folder": "Lecture11/Lab06_SearchPagination"
+  },
+  {
+    "lecture": 11,
+    "slide": 78,
+    "folder": "Lecture11/Lab07_SortingPagination"
+  },
+  {
+    "lecture": 11,
+    "slide": 79,
+    "folder": "Lecture11/Lab08_SecurePagination"
+  },
+  {
+    "lecture": 11,
+    "slide": 80,
+    "folder": "Lecture11/MiniProject_PaginatedStudents"
+  },
+  {
+    "lecture": 11,
+    "slide": 86,
+    "folder": "Lecture11/Assignment"
+  },
+  {
+    "lecture": 12,
+    "slide": 74,
+    "folder": "Lecture12/Lab01_SearchForm"
+  },
+  {
+    "lecture": 12,
+    "slide": 75,
+    "folder": "Lecture12/Lab02_LikeSearch"
+  },
+  {
+    "lecture": 12,
+    "slide": 76,
+    "folder": "Lecture12/Lab03_MultiColumnSearch"
+  },
+  {
+    "lecture": 12,
+    "slide": 77,
+    "folder": "Lecture12/Lab04_SearchFilters"
+  },
+  {
+    "lecture": 12,
+    "slide": 78,
+    "folder": "Lecture12/Lab05_SearchPagination"
+  },
+  {
+    "lecture": 12,
+    "slide": 79,
+    "folder": "Lecture12/Lab06_FullText"
+  },
+  {
+    "lecture": 12,
+    "slide": 80,
+    "folder": "Lecture12/Lab07_BooleanSearch"
+  },
+  {
+    "lecture": 12,
+    "slide": 81,
+    "folder": "Lecture12/Lab08_SecureSearch"
+  },
+  {
+    "lecture": 12,
+    "slide": 82,
+    "folder": "Lecture12/MiniProject_StudentSearch"
+  },
+  {
+    "lecture": 12,
+    "slide": 88,
+    "folder": "Lecture12/Assignment"
+  }
+]

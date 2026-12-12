@@ -1,0 +1,15 @@
+{
+  "passed": 10,
+  "checks": [
+    "Every exercise opens or redirects to login",
+    "Grade boundaries and loop totals",
+    "Sticky validation, escaping and redirect",
+    "Upload validation, storage and controlled deletion",
+    "Strict dates, past dates and event persistence",
+    "OOP validation and polymorphism",
+    "CRUD, duplicates, PRG, IDs and CSRF",
+    "Registration, role restriction, logout and timeout",
+    "Pagination boundaries, filters, injection text and FULLTEXT",
+    "Safe exception and mail failure responses"
+  ]
+}

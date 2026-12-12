@@ -1,0 +1,10 @@
+.work/
+config/local.php
+storage/*
+!storage/.gitkeep
+!storage/.htaccess
+**/data/*
+!**/data/.gitkeep
+**/uploads/*
+!**/uploads/.gitkeep
+*.log
